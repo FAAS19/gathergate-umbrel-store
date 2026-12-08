@@ -1,0 +1,49 @@
+manifestVersion: 1
+id: tensorforge-gathergate
+storage:
+  dataRoot: data
+category: files
+name: GatherGate
+version: "1.4.0"
+tagline: Self-hosted magic-link client document checklist and encrypted intake vault
+icon: https://gathergate.app/favicon.svg
+description: >-
+  Open GatherGate in your browser after installation to create your operator
+  workspace and brand your client portal. Before sending links to external
+  clients, expose GatherGate behind your preferred TLS reverse proxy or tunnel
+  and set your public domain in BASE_URL; on LAN, links default to
+  http://umbrel.local:3088.
+
+
+  GatherGate is an open-source, self-hosted alternative to Content Snare and
+  FileInvite built on Node.js 24, SQLite WAL, and per-record AES-256-GCM
+  encryption with zero telemetry.
+
+
+  - Send passwordless magic-link checklists with optional 6-digit email OTP verification
+
+  - Catch mistyped tax and bank IDs at submission with deterministic AU, UK, US, and EU checksums
+
+  - Verify real file magic bytes before encrypting uploads and review decrypted PDFs inline
+
+  - Automate reminders, canonical ZIP exports, 6 HMAC-signed webhook events, and metadata-only MCP 2.0 triage
+releaseNotes: >-
+  v1.4.0 adds operator triage notifications (instant email alerts, scheduled UTC
+  daily digest, and single-field Slack, Microsoft Teams, or Mattermost incoming
+  webhooks encrypted at rest and SSRF-validated) alongside security hardening
+  including cross-spawn 7.1.2 and CodeQL fixes.
+developer: TensorForge
+website: https://gathergate.app/
+dependencies: []
+repo: https://github.com/FAAS19/gathergate
+support: https://github.com/FAAS19/gathergate/issues
+port: 3088
+gallery:
+  - https://gathergate.app/screenshots/operator-dashboard.png
+  - https://gathergate.app/screenshots/client-portal-desktop.png
+  - https://gathergate.app/screenshots/operator-review.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: TensorForge
+submission: https://github.com/FAAS19/gathergate-umbrel-store

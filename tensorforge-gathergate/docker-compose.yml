@@ -6,7 +6,7 @@ services:
       PROXY_AUTH_WHITELIST: "/c/*,/assets/*,/favicon.svg,/site.webmanifest,/api/client/*,/api/public/*,/healthz,/mcp"
 
   web:
-    image: ghcr.io/faas19/gathergate:1.4.0@sha256:cc1f4b06f7aab59811406540284926a00e985650e523a026251edb59d0c04f23
+    image: ghcr.io/faas19/gathergate:1.4.0@sha256:54be0d2598c3449c166058843d38f7f26ef3ac83b177a9c1e9fad13e0ba5b790
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 30s
